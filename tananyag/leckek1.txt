@@ -1,0 +1,389 @@
+U 1. Első szavak
+# szia|Szia, én vagyok…|Köszönsz, bemutatkozol, és megkérdezed, hogy van a másik.
+w zdravo = szia
+w ćao = csaó, szia = érkezéskor és búcsúzáskor is
+w dobro jutro = jó reggelt
+w dobar dan = jó napot
+w dobro veče = jó estét
+w doviđenja = viszontlátásra
+w hvala = köszönöm
+w molim = kérem, szívesen = így veszik fel a telefont is
+w izvinite = elnézést = magázva; tegezve: izvini
+w da = igen; hogy = kötőszóként „hogy”
+w ne = nem
+w drago mi je = örülök, hogy megismertelek
+w ja = én
+w ti = te
+w kako = hogyan
+w ko = ki
+g A „biti” (lenni) ige rövid alakja
+p Magyarul a „Kata vagyok” mondatban ott a vagyok, de a „Kata magyar” mondatból kimarad a van. Szerbül soha nem marad ki: Kata je Mađarica.
+t Személy|Szerb|Magyar
+r ja|ja sam|vagyok
+r ti|ti si|vagy
+r on, ona, ono|on je, ona je|ő van
+r mi|mi smo|vagyunk
+r vi|vi ste|vagytok, Ön van
+r oni, one|oni su|vannak
+p A személyes névmás (ja, ti) kihagyható, mint a magyarban. Ilyenkor viszont a rövid „sam” nem állhat a mondat elején, valaminek meg kell előznie: Ja sam Ana, vagy Ana sam. „Sam Ana” nincs.
+! A „vi” egyszerre jelenti azt, hogy ti, és azt, hogy Ön. Idősebbekkel, így a párod nagyszüleivel is, kezdd „vi”-vel.
+s Zdravo, ja sam Ana. = Szia, Anna vagyok.
+s Kako si? = Hogy vagy?
+s Dobro sam, hvala. = Jól vagyok, köszönöm.
+s A ti? = És te?
+s Ko je ona? = Ki ő? (nőről)
+s Ona je Mađarica. = Ő magyar. (nő)
+s Mi smo dobro. = Mi jól vagyunk.
+s Dobar dan, kako ste? = Jó napot, hogy van?
+d Marko: Dobar dan! Ja sam Marko. = Jó napot! Marko vagyok.
+d Ana: Zdravo! Ja sam Ana. Drago mi je. = Szia! Anna vagyok. Örülök, hogy megismertelek.
+d Marko: Drago mi je. Kako si? = Én is örülök. Hogy vagy?
+d Ana: Dobro sam, hvala. A ti? = Jól vagyok, köszönöm. És te?
+d Marko: I ja sam dobro. = Én is jól vagyok.
+f Ja ___ Ana.|sam|si, je|Anna vagyok.|ja → sam
+f Kako ___ ti?|si|sam, ste|Hogy vagy?|ti → si
+f Ona ___ Mađarica.|je|su, si|Ő magyar.|ona → je. A „van” szerbül nem marad ki.
+f Dobar dan, kako ___?|ste|si, smo|Jó napot, hogy van?|Magázáskor vi → ste
+m Köszönj ma egész nap szerbül: dobro jutro, dobar dan, dobro veče.
+# betuk|Betűk és hangok|Ki tudsz mondani minden szerb szót, amit leírva látsz.
+w čaj = tea = č = magyar cs
+w kuća = ház = ć = lágy hang a cs és a ty között
+w škola = iskola = š = magyar s
+w sat = óra = s = magyar sz
+w žena = nő, feleség = ž = magyar zs
+w zima = tél = z = magyar z
+w džem = lekvár = dž = magyar dzs
+w đak = kisiskolás = đ = nagyon közel a magyar gy-hez
+w ljubav = szerelem = lj = l és j egybeejtve
+w konj = ló = nj = magyar ny
+w cena = ár = c = magyar c
+w prst = ujj = az r itt magánhangzó
+w trg = tér
+w hleb = kenyér = h-t mindig ejtjük
+w reč = szó
+w slovo = betű
+g Harminc betű, harminc hang
+p Jó hír: a szerb pontosan úgy olvasandó, ahogy le van írva. Egy betű mindig egy hang, és a hangok nagy része megvan a magyarban.
+t Szerb|Magyarul ejtsd|Példa
+r s|sz|sat
+r š|s|škola
+r z|z|zima
+r ž|zs|žena
+r c|c|cena
+r č|cs (kemény)|čaj
+r ć|lágy hang, cs és ty között|kuća
+r dž|dzs|džem
+r đ|majdnem gy|đak
+r lj|l + j egybe|ljubav
+r nj|ny|konj
+r a|rövid, nyílt á, nem a magyar a|mama
+r e|a magyar e-hez közel|reč
+p A magyar „a” hang nincs meg a szerbben. A „mama” szót úgy mondd, mint egy rövid „máma” szót.
+p A hangsúly nem mindig az első szótagon van, de az utolsóra szinte soha nem esik. Hallgasd meg, és ismételd hangosan.
+! A legveszélyesebb pár: a szerb s = magyar sz, a szerb š = magyar s. A „sat” tehát „szat”.
+s Ovo je moja kuća. = Ez az én házam.
+s To je dobra škola. = Az egy jó iskola.
+s Čaj je dobar. = Jó a tea.
+s Hleb je na stolu. = A kenyér az asztalon van.
+s Ljubav je lepa reč. = A szerelem szép szó.
+s Trg je tamo. = Ott van a tér.
+d Ana: Kako se kaže „ház” na srpskom? = Hogy mondják szerbül, hogy „ház”?
+d Marko: Kuća. = Kuća.
+d Ana: Kuća. Je l’ dobro? = Kuća. Jó így?
+d Marko: Jeste, odlično! = Igen, kiváló!
+f Magyar „s” hang szerbül:|š|s, z|a „só” kezdőhangja|A szerb s a magyar sz.
+f Magyar „ny” hang szerbül:|nj|n, lj|az „nyár” kezdőhangja|konj = ló
+f Magyar „zs” hang szerbül:|ž|z, š|a „zsák” kezdőhangja|žena = nő
+f Magyar „sz” hang szerbül:|s|š, c|a „szó” kezdőhangja|sat = óra
+m Olvass fel hangosan öt szerb feliratot vagy terméknevet, és kérd meg a párodat, hogy javítson ki.
+# kerdes|Kérdés és tagadás|Eldöntendő kérdést teszel fel, igennel és nemmel válaszolsz.
+w Mađarica = magyar nő
+w Mađar = magyar férfi
+w Srbin = szerb férfi
+w Srpkinja = szerb nő
+w srpski = szerb (nyelv)
+w mađarski = magyar (nyelv)
+w šta = mi, mit
+w gde = hol
+w odakle = honnan
+w umorna = fáradt (nő) = férfi: umoran
+w gladna = éhes (nő) = férfi: gladan
+w žedna = szomjas (nő) = férfi: žedan
+w srećna = boldog (nő) = férfi: srećan
+w ovde = itt
+w tamo = ott
+w naravno = természetesen
+g Da li…? és nisam
+p Eldöntendő kérdés: tedd a mondat elejére, hogy „da li”. Olyan, mint a magyar „-e” vagy a „vajon”. Da li si gladna? = Éhes vagy?
+p Beszédben gyakran csak ennyi: „je l’” vagy „jesi li”. Jesi li gladna? ugyanazt jelenti.
+t Állítás|Tagadás|Hosszú alak (rövid válasz)
+r sam|nisam|jesam
+r si|nisi|jesi
+r je|nije|jeste
+r smo|nismo|jesmo
+r ste|niste|jeste
+r su|nisu|jesu
+p Rövid válasznál a hosszú alak kell: Jesi li umorna? – Jesam. vagy Nisam. Csak „sam”-mal nem lehet válaszolni.
+! A „nisam” egybeírva, egy szó. A többi igénél a ne külön áll: ne znam = nem tudom.
+s Da li si gladna? ~ Jesi li gladna? = Éhes vagy? (nőtől)
+s Nisam gladna, žedna sam. = Nem éhes vagyok, hanem szomjas.
+s Odakle si? = Honnan jöttél?
+s Ja sam iz Mađarske. = Magyarországról jöttem.
+s Šta je to? = Mi az?
+s Gde je Marko? = Hol van Marko?
+s On nije ovde. = Ő nincs itt.
+s Da li ste vi Srbin? = Ön szerb? (férfitól)
+d Baka: Da li si umorna? = Fáradt vagy?
+d Ana: Nisam, ali sam gladna. = Nem, de éhes vagyok.
+d Baka: Odakle si? = Hová valósi vagy?
+d Ana: Iz Mađarske. Ja sam Mađarica. = Magyarországról. Magyar vagyok.
+d Baka: Odlično! = Kitűnő!
+f ___ li si umorna?|Da|Ne, Šta|Fáradt vagy?|Eldöntendő kérdés: da li
+f On ___ ovde.|nije|ne je, nisam|Ő nincs itt.|ne + je = nije, egybeírva
+f Jesi li gladna? – ___.|Jesam|Sam, Si|Éhes vagy? – Igen.|Rövid válaszban a hosszú alak áll.
+f Mi ___ umorni.|nismo|niste, nisu|Nem vagyunk fáradtak.|mi → nismo
+m Kérdezd meg ma a párodat háromszor: Da li si umoran? Da li si gladan?
+# csalad|A család és a nemek|Bemutatod a családodat, és tudod, melyik szó milyen nemű.
+w mama = anya, anyu = nő
+w tata = apa, apu = férfi, bár -a a vége
+w brat = fiútestvér = hímnem
+w sestra = lánytestvér = nőnem
+w baka = nagymama = nőnem
+w deda = nagypapa = férfi, bár -a a vége
+w dečko = fiú, barát (akivel jársz) = hímnem
+w devojka = lány, barátnő (akivel jársz) = nőnem
+w drug = barát (haver) = hímnem
+w dete = gyerek = semlegesnem
+w pas = kutya = hímnem
+w mačka = macska = nőnem
+w ime = név = semlegesnem
+w porodica = család = nőnem
+w moj = az én …-m (hímnem) = moja, moje
+w tvoj = a te …-d (hímnem) = tvoja, tvoje
+g Három nem: a szó vége árulja el
+p A magyarban nincs nyelvtani nem, ezért ez új lesz. Szerencsére szinte mindig látszik a szó végén.
+t Nem|A szó vége|Példa|Az én…|Ez a…
+r hímnem|mássalhangzó|brat, pas, sto|moj brat|ovaj sto
+r nőnem|-a|sestra, kuća|moja sestra|ova kuća
+r semlegesnem|-o vagy -e|dete, selo|moje dete|ovo selo
+p A nem azért fontos, mert a birtokos szó és a melléknév is hozzá igazodik: moj brat, de moja sestra.
+p Kivétel: tata, deda és kolega -a végű, mégis férfi, ezért moj tata. A ljubav (szerelem), noć (éjszaka), stvar (dolog) mássalhangzóra végződik, mégis nőnemű: moja ljubav.
+! Bemutatáskor mindig „ovo je”, nemtől függetlenül: Ovo je moj brat. Ovo je moja mama.
+s Ovo je moja porodica. = Ez a családom.
+s Ovo je moj dečko. = Ő a barátom. (akivel járok)
+s Moja mama je Mađarica. = Az anyukám magyar.
+s Kako se zove tvoja sestra? = Hogy hívják a lánytestvéredet?
+s Zove se Jelena. = Jelenának hívják.
+s Moj brat ima psa. = A fiútestvéremnek van kutyája.
+s Tvoje dete je lepo. = Szép a gyereked.
+s Moje ime je Ana. = A nevem Anna.
+d Ana: Ko je ovo? = Ki ez?
+d Marko: Ovo je moja baka, a ovo je moj deda. = Ez a nagymamám, ez pedig a nagypapám.
+d Ana: Kako se zove tvoja baka? = Hogy hívják a nagymamádat?
+d Marko: Zove se Milica. = Milicának hívják.
+d Ana: Lepo ime! = Szép név!
+f Ovo je ___ sestra.|moja|moj, moje|Ez a lánytestvérem.|sestra -a végű, nőnemű
+f Ovo je ___ tata.|moj|moja, moje|Ő az apukám.|tata férfi, ezért moj
+f ___ dete je ovde.|Moje|Moj, Moja|A gyerekem itt van.|dete semlegesnemű
+f Moja ___|ljubav|brat, pas|a szerelmem|ljubav kivétel: nőnemű
+m Mutass be a párodnak egy családi fotót szerbül: Ovo je moja mama. Ovo je moj brat.
+U 2. Mindennapok
+# jelen1|Beszélek, tanulok, szeretek|Elmondod, mit csinálsz, mit tudsz és mit szeretsz.
+w govoriti = beszélni = govorim
+w učiti = tanulni = učim
+w voleti = szeretni = volim
+w raditi = dolgozni, csinálni = radim
+w misliti = gondolni = mislim
+w znati = tudni = znam
+w imati = birtokolni, valakinek van = imam
+w razumeti = érteni = razumem, oni razumeju
+w gledati = nézni = gledam
+w slušati = hallgatni = slušam
+w malo = egy kicsit
+w mnogo = sokat, nagyon
+w sada = most
+w i = és; is
+w ali = de
+w polako = lassan
+g Jelen idő: -am és -im
+p A legtöbb szerb ige végződése kiszámítható. Két nagy csoporttal kezdünk.
+t Személy|gledati (-am)|govoriti (-im)
+r ja|gledam|govorim
+r ti|gledaš|govoriš
+r on, ona|gleda|govori
+r mi|gledamo|govorimo
+r vi|gledate|govorite
+r oni|gledaju|govore
+p A végződések közösek: -m, -š, –, -mo, -te. Csak a harmadik személy többes száma különbözik: -aju vagy -e.
+p Tagadás: a „ne” külön szó az ige előtt: ne razumem. Két kivétel egybeírva: imam → nemam, hoću → neću.
+! A magyar „nekem van” szerkezet szerbül egyszerű ige: Imam brata = Van egy fiútestvérem.
+s Učim srpski. = Szerbül tanulok.
+s Govorim malo srpski. = Beszélek egy kicsit szerbül.
+s Ne razumem. = Nem értem.
+s Molim te, govori polako. = Kérlek, beszélj lassan.
+s Šta radiš? = Mit csinálsz?
+s Gledam film. = Filmet nézek.
+s Mnogo volim muziku. = Nagyon szeretem a zenét.
+s Oni govore mađarski. = Ők beszélnek magyarul.
+s Nemam vremena. = Nincs időm.
+d Komšinica: Da li govoriš srpski? = Beszélsz szerbül?
+d Ana: Malo. Sada učim. = Egy kicsit. Most tanulok.
+d Komšinica: Odlično govoriš! = Kiválóan beszélsz!
+d Ana: Hvala, ali ne razumem sve. = Köszönöm, de nem értek mindent.
+d Komšinica: Polako, polako. = Csak szép lassan.
+f Ja ___ srpski.|učim|uči, učiš|Szerbül tanulok.|ja → -m
+f Oni ___ mađarski.|govore|govoriju, govori|Ők magyarul beszélnek.|-im csoport: oni govore
+f Mi ___ film.|gledamo|gledate, gledaju|Filmet nézünk.|mi → -mo
+f Ja ___ brata.|nemam|ne imam, nisam|Nincs fiútestvérem.|imam tagadva egy szó: nemam
+m Mondj a párodnak három dolgot, amit szeretsz: Volim… Volim… Volim…
+# jelen2|A napom|Elmeséled egy átlagos napodat reggeltől estig.
+w ustajati = felkelni = ustajem
+w piti = inni = pijem
+w jesti = enni = jedem
+w ići = menni = idem
+w čitati = olvasni = čitam
+w pisati = írni = pišem
+w kuvati = főzni = kuvam
+w spavati = aludni = spavam
+w kupovati = vásárolni = kupujem
+w jutro = reggel (főnév) = semlegesnem
+w veče = este (főnév) = semlegesnem
+w ujutru = reggel (mikor?)
+w uveče = este (mikor?)
+w uvek = mindig
+w ponekad = néha
+w nikad = soha
+w posao = munka = hímnem
+g Jelen idő: -em, és ami benne trükkös
+p A harmadik csoport végződése -em, és itt a szótár szerinti alakból nem mindig látszik a tő. Ezért ezeket az igéket mindig két alakban tanuld: piti, pijem.
+t Személy|piti|pisati|ići
+r ja|pijem|pišem|idem
+r ti|piješ|pišeš|ideš
+r on, ona|pije|piše|ide
+r mi|pijemo|pišemo|idemo
+r vi|pijete|pišete|idete
+r oni|piju|pišu|idu
+p Az -ovati végű igékből -ujem lesz: kupovati → kupujem, putovati → putujem.
+p Kettős tagadás kell, pont mint magyarul: Nikad ne pijem kafu = Soha nem iszom kávét.
+! Itt a harmadik személy többes száma -u: piju, pišu, idu.
+s Ujutru pijem kafu. = Reggel kávét iszom.
+s Uvek ustajem u sedam. = Mindig hétkor kelek.
+s Šta jedeš? = Mit eszel?
+s Uveče čitam knjigu. = Este könyvet olvasok.
+s Idemo na posao. = Munkába megyünk.
+s On nikad ne kuva. = Ő soha nem főz.
+s Ponekad kupujem na pijaci. = Néha a piacon vásárolok.
+s Kad ideš na spavanje? = Mikor mész aludni?
+d Marko: Kad ustaješ? = Mikor kelsz?
+d Ana: Uvek ustajem u šest. = Mindig hatkor kelek.
+d Marko: Tako rano! Šta radiš ujutru? = Ilyen korán! Mit csinálsz reggel?
+d Ana: Pijem kafu i čitam. A ti? = Kávézom és olvasok. És te?
+d Marko: Ja spavam! = Én alszom!
+f Ujutru ___ kafu.|pijem|pitim, pijam|Reggel kávét iszom.|piti → pijem
+f Oni ___ na posao.|idu|ideju, ide|Munkába mennek.|ići → oni idu
+f Ona nikad ___ meso.|ne jede|jede, ne jedu|Soha nem eszik húst.|Kettős tagadás kell: nikad ne…
+f Mi ___ hleb.|kupujemo|kupovamo, kupujem|Kenyeret veszünk.|kupovati → kupujemo
+m Lefekvés előtt mondj el három mondatot a napodról jelen időben.
+# targy|A kávézóban|Rendelsz, és jól használod a tárgyesetet.
+w kafa = kávé = nőnem
+w voda = víz = nőnem
+w pivo = sör = semlegesnem
+w vino = bor = semlegesnem
+w sok = üdítő, gyümölcslé = hímnem
+w mleko = tej = semlegesnem
+w šećer = cukor = hímnem
+w kolač = sütemény = hímnem
+w račun = számla = hímnem
+w konobar = pincér = hímnem
+w hteti = akarni, kérni = hoću; tagadva: neću
+w želeti = szeretne, kíván = želim
+w još = még
+w bez = nélkül
+w sa = -val, -vel
+w izvolite = tessék, parancsoljon
+g Tárgyeset (akuzativ): a magyar -t
+p Amit magyarul -t raggal mondasz, az szerbül tárgyeset. A lényeg egy mondatban: a nőnemű -a helyett -u lesz.
+t Nem|Alapalak|Tárgyeset|Példa
+r nőnem|kafa|kafu|Pijem kafu.
+r hímnem, élettelen|sok|sok (nem változik)|Pijem sok.
+r hímnem, élőlény|brat|brata|Volim brata.
+r semlegesnem|pivo|pivo (nem változik)|Pijem pivo.
+p Hímnemnél az számít, hogy élőlény-e. Vidim sto (asztalt látok), de vidim konobara (pincért látok).
+p A jelző is igazodik: moja sestra → moju sestru, dobra kafa → dobru kafu.
+! Rendeléskor a legudvariasabb a „Molim Vas, jednu kafu” vagy a „Može jedna kafa?”. A „hoću” önmagában kicsit nyers.
+s Želim jednu kafu, molim. = Egy kávét szeretnék, kérem.
+s Molim vas, račun. = Kérem a számlát.
+s Hoću vodu bez gasa. = Szénsavmentes vizet kérek.
+s Ne pijem pivo. = Nem iszom sört.
+s Kafu sa mlekom, molim. = Tejes kávét kérek.
+s Da li imate kolače? = Van süteményük?
+s Volim tvoju mamu. = Szeretem az anyukádat.
+s Još jedan sok, molim. = Még egy üdítőt kérek.
+d Konobar: Dobar dan, izvolite! = Jó napot, parancsoljanak!
+d Ana: Dobar dan! Jednu kafu sa mlekom, molim. = Jó napot! Egy tejes kávét kérek.
+d Konobar: A za vas? = És Önnek?
+d Marko: Za mene sok. = Nekem egy üdítőt.
+d Ana: I jedan kolač, molim vas. = És egy süteményt, legyen szíves.
+d Konobar: Odmah! = Azonnal!
+f Pijem ___.|kafu|kafa, kafe|Kávét iszom.|nőnem: -a → -u
+f Vidim ___.|konobara|konobar, konobaru|Látom a pincért.|hímnemű élőlény: + a
+f Želim ___.|sok|soka, soku|Üdítőt szeretnék.|hímnemű élettelen: nem változik
+f Volim tvoju ___.|sestru|sestra, sestre|Szeretem a lánytestvéredet.|tvoja sestra → tvoju sestru
+m A következő kávézásnál te rendelj, végig szerbül.
+# szamok|Számok és vásárlás|Megkérdezed az árat, és megérted a választ.
+w jedan = egy = jedna, jedno
+w dva = kettő = nőnemmel: dve
+w tri = három
+w četiri = négy
+w pet = öt
+w šest = hat
+w sedam = hét (szám)
+w osam = nyolc
+w devet = kilenc
+w deset = tíz
+w sto = száz; asztal
+w hiljada = ezer
+w koliko = mennyi, hány
+w košta = kerül valamennyibe
+w jeftino = olcsó, olcsón
+w skupo = drága, drágán
+w kilogram = kilogramm = röviden: kilo
+w kesa = zacskó, szatyor
+g Számok, és mi jön utánuk
+t Szám|Szerb|Szám|Szerb
+r 11|jedanaest|20|dvadeset
+r 12|dvanaest|30|trideset
+r 13|trinaest|40|četrdeset
+r 14|četrnaest|50|pedeset
+r 15|petnaest|60|šezdeset
+r 16|šesnaest|70|sedamdeset
+r 17|sedamnaest|80|osamdeset
+r 18|osamnaest|90|devedeset
+r 19|devetnaest|100, 200, 300|sto, dvesta, trista
+p Összetétel: 21 = dvadeset jedan, 156 = sto pedeset šest.
+p Magyarul a szám után egyes szám jön (öt alma). Szerbül a szám dönti el az alakot.
+t Szám|Alak|dinar|jabuka (alma)
+r 1|alanyeset|jedan dinar|jedna jabuka
+r 2, 3, 4|birtokos eset, egyes szám|dva dinara|dve jabuke
+r 5 és több|birtokos eset, többes szám|pet dinara|pet jabuka
+p Az összetett számoknál az utolsó szó számít: dvadeset jedan dinar, dvadeset dve jabuke. A 11–14 kivétel, ezek után többes szám áll.
+! Az ezres nőnemű: hiljadu dinara, dve hiljade, pet hiljada.
+s Koliko košta? = Mennyibe kerül?
+s Koliko koštaju jabuke? = Mennyibe kerül az alma?
+s Dvesta dinara. = Kétszáz dinár.
+s Dva kilograma jabuka, molim. = Két kiló almát kérek.
+s To je skupo. = Ez drága.
+s Imam dve sestre. = Két lánytestvérem van.
+s Treba mi kesa. = Kell egy szatyor.
+s Da li mogu da platim karticom? = Fizethetek kártyával?
+d Prodavačica: Izvolite! = Tessék!
+d Ana: Koliko koštaju jabuke? = Mennyibe kerül az alma?
+d Prodavačica: Sto dvadeset dinara za kilo. = Százhúsz dinár kilója.
+d Ana: Dva kilograma, molim. = Két kilót kérek.
+d Prodavačica: Dvesta četrdeset. Treba vam kesa? = Kétszáznegyven. Kell szatyor?
+d Ana: Ne treba, hvala. = Nem kell, köszönöm.
+f Imam dve ___.|sestre|sestra, sestru|Két lánytestvérem van.|2–4 után egyes számú birtokos eset
+f Pet ___, molim.|jabuka|jabuke, jabuku|Öt almát kérek.|5-től többes számú birtokos eset
+f Imam ___ brata.|dva|dve, jedan|Két fiútestvérem van.|hímnemmel dva, nőnemmel dve
+f 15 =|petnaest|pedeset, pet|tizenöt|-naest = tizen-, -deset = -ven, -van
+m Boltban mondd ki magadban szerbül három termék árát.

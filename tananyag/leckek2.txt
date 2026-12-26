@@ -1,0 +1,389 @@
+U 3. Hol, hová, mikor
+# hol|Hol van?|Megmondod, hol vagy és hol van valami.
+w grad = város = hímnem
+w selo = falu = semlegesnem
+w stan = lakás = hímnem
+w soba = szoba = nőnem
+w kuhinja = konyha = nőnem
+w kupatilo = fürdőszoba = semlegesnem
+w krevet = ágy = hímnem
+w prodavnica = bolt = nőnem
+w ulica = utca = nőnem
+w restoran = étterem = hímnem
+w telefon = telefon = hímnem
+w ključ = kulcs = hímnem
+w u = -ban, -ben; -ba, -be
+w na = -on, -en, -ön; -ra, -re
+w živeti = élni, lakni = živim
+w blizu = közel
+w daleko = messze
+g U és na + helyhatározó eset (lokativ)
+p Magyarul raggal mondod, hogy házban, asztalon. Szerbül elöljárót teszel a szó elé, és a szó vége is változik.
+t Nem|Alapalak|Hol?|Végződés
+r nőnem|kuća, škola|u kući, u školi|-i
+r hímnem|grad, sto|u gradu, na stolu|-u
+r semlegesnem|selo|u selu|-u
+p Az „u” belsőt jelent (-ban, -ben), a „na” felületet (-on, -en). Néhány helyet szokás szerint kell megtanulni: na poslu (munkában), na fakultetu (egyetemen), na pijaci (piacon), na moru (tengernél).
+p Városnevek is ragozódnak: Beograd → u Beogradu, Subotica → u Subotici, Novi Sad → u Novom Sadu, Budimpešta → u Budimpešti.
+! k, g, h az -i előtt megváltozik: banka → u banci, Amerika → u Americi, knjiga → u knjizi.
+s Živim u Budimpešti. = Budapesten élek.
+s Gde je kupatilo? = Hol van a fürdőszoba?
+s Mama je u kuhinji. = Anya a konyhában van.
+s Telefon je na stolu. = A telefon az asztalon van.
+s Ključ je u sobi. = A kulcs a szobában van.
+s Prodavnica je blizu. = A bolt közel van.
+s Radim u školi. = Iskolában dolgozom.
+s Gde živiš? = Hol laksz?
+d Ana: Gde si? = Hol vagy?
+d Marko: U gradu, u restoranu. A ti? = A városban, az étteremben. És te?
+d Ana: Još sam u stanu. Gde je ključ? = Még a lakásban vagyok. Hol van a kulcs?
+d Marko: Na stolu, u kuhinji. = Az asztalon, a konyhában.
+d Ana: Nije tamo! = Nincs ott!
+d Marko: Ups. Ovde je. = Hoppá. Itt van.
+f Mama je u ___.|kuhinji|kuhinja, kuhinju|Anya a konyhában van.|hol? nőnem → -i
+f Knjiga je na ___.|stolu|sto, stola|A könyv az asztalon van.|hol? hímnem → -u
+f Radim u ___.|banci|banki, banku|Bankban dolgozom.|k az -i előtt c lesz
+f Živimo u ___.|selu|selo, sela|Faluban élünk.|semlegesnem → -u
+m Járd végig a lakást, és mondd ki, mi hol van: Telefon je na stolu…
+# hova|Hová mész?|Különbséget teszel a hol és a hová között.
+w kuda = merre, hová
+w pijaca = piac = nőnem
+w bioskop = mozi = hímnem
+w more = tenger = semlegesnem
+w bolnica = kórház = nőnem
+w autobus = busz = hímnem
+w auto = autó = hímnem, bár -o a vége
+w voz = vonat = hímnem
+w stanica = állomás, megálló = nőnem
+w karta = jegy, térkép = nőnem
+w putovati = utazni = putujem
+w dolaziti = jönni, érkezni = dolazim
+w kući = haza; otthon = így is: kod kuće = otthon
+w peške = gyalog
+w levo = balra
+w desno = jobbra
+w pravo = egyenesen
+g Hol vagy hová? Ugyanaz az elöljáró, más eset
+p Magyarul más rag kell (városban, városba). Szerbül az u és a na marad, de a szó vége változik: hová kérdésre tárgyeset jön.
+t Kérdés|Eset|nőnem|hímnem
+r Gde? (hol)|lokativ|u školi|u gradu
+r Kuda? (hová)|tárgyeset|u školu|u grad
+p A hímnemű élettelen szó hová kérdésre nem kap semmit: Idem u grad. A nőnemű -u végű lesz: Idem u banku.
+p Haza, otthon: Idem kući = Megyek haza. Kod kuće sam = Otthon vagyok.
+p Emberhez „kod” elöljáróval mész, birtokos esettel: Idem kod bake = Megyek a nagymamához.
+! Beszédben sokan „gde ideš?” formában kérdezik a „kuda ideš?” helyett. Mindkettőt meg fogod hallani.
+s Kuda ideš? ~ Gde ideš? = Hová mész?
+s Idem u prodavnicu. = Boltba megyek.
+s Idemo na more! = Megyünk a tengerhez!
+s Idem kući. = Megyek haza.
+s Kod kuće sam. = Otthon vagyok.
+s Autobus ide u Suboticu. = A busz Szabadkára megy.
+s Jednu kartu za Beograd, molim. = Egy jegyet kérek Belgrádba.
+s Sutra idemo kod bake. = Holnap a nagymamához megyünk.
+s Idite pravo, pa levo. = Menjen egyenesen, aztán balra.
+d Marko: Kuda ideš? = Hová mész?
+d Ana: Idem u grad, u prodavnicu. = A városba megyek, a boltba.
+d Marko: Ideš peške? = Gyalog mész?
+d Ana: Ne, idem autobusom. = Nem, busszal megyek.
+d Marko: Ja sam u gradu. Čekam te na stanici! = Én a városban vagyok. A megállóban várlak!
+f Idem u ___.|školu|školi, škola|Iskolába megyek.|hová? → tárgyeset
+f On je u ___.|gradu|grad, grada|A városban van.|hol? → lokativ
+f Idemo na ___.|pijacu|pijaci, pijaca|Piacra megyünk.|hová? → tárgyeset
+f Sutra idem kod ___.|bake|baki, baku|Holnap a nagymamához megyek.|kod + birtokos eset
+m Ha ma elindulsz valahová, mondd ki előtte: Idem u… vagy Idem na…
+# ido|Idő, napok, találkozó|Időpontot beszélsz meg.
+w danas = ma
+w sutra = holnap
+w juče = tegnap
+w ponedeljak = hétfő
+w utorak = kedd
+w sreda = szerda
+w četvrtak = csütörtök
+w petak = péntek
+w subota = szombat
+w nedelja = vasárnap; hét (7 nap)
+w vreme = idő, időjárás = semlegesnem
+w kada = mikor = röviden: kad
+w posle = után, később
+w pre = előtt
+w rano = korán
+w kasno = későn
+w slobodna = ráér, szabad (nő) = férfi: slobodan
+g Hány óra? Melyik napon?
+p Hány óra van: Koliko je sati? Válasz: Sada je pet sati, vagy röviden: pet.
+t Óra|Szerb|Magyar
+r 1:00|jedan sat|egy óra
+r 2, 3, 4|dva, tri, četiri sata|két, három, négy óra
+r 5-től|pet sati|öt óra
+r 7:30|pola osam, sedam i trideset|fél nyolc
+r 7:15|sedam i petnaest|negyed nyolc
+r 7:45|petnaest do osam|háromnegyed nyolc
+p A „pola osam” ugyanúgy működik, mint a magyar „fél nyolc”. Itt a magyar gondolkodás segít!
+p Hánykor: u pet. Melyik napon: u + tárgyeset: u petak, u sredu, u subotu. Rendszeresen: petkom (péntekenként), subotom (szombatonként).
+! A napokat kis kezdőbetűvel írjuk, mint magyarul. A „nedelja” vasárnapot és hetet is jelent: dve nedelje = két hét.
+s Koliko je sati? = Hány óra van?
+s Sada je pola osam. = Most fél nyolc van.
+s Vidimo se u petak. = Pénteken találkozunk.
+s Da li si slobodna sutra? = Ráérsz holnap? (nőtől)
+s U sredu radim do šest. = Szerdán hatig dolgozom.
+s Kada dolaziš? = Mikor jössz?
+s Dolazim posle posla. = Munka után jövök.
+s Danas je lepo vreme. = Ma szép idő van.
+d Jelena: Da li si slobodna u subotu? = Ráérsz szombaton?
+d Ana: U subotu radim. Slobodna sam u nedelju. = Szombaton dolgozom. Vasárnap ráérek.
+d Jelena: Odlično. U koliko sati? = Remek. Hány órakor?
+d Ana: Posle ručka, u pola tri? = Ebéd után, fél háromkor?
+d Jelena: Može! Vidimo se! = Rendben! Találkozunk!
+f Vidimo se u ___.|subotu|subota, suboti|Szombaton találkozunk.|melyik napon: u + tárgyeset
+f Radim tri ___.|sata|sati, sat|Három órát dolgozom.|2–4 → sata, 5-től → sati
+f 9:30 = pola ___|deset|devet, osam|fél tíz|ugyanúgy, mint magyarul
+f Dolazim ___ posla.|posle|na, u|Munka után jövök.|posle + birtokos eset
+m Beszélj meg egy programot a pároddal szerbül: nap, óra, hely.
+# modal|Akarok, tudok, kell|Kérsz, terveket mondasz, engedélyt kérsz.
+w moći = -hat, -het; tud, képes = mogu, možeš, može
+w morati = kell, muszáj = moram
+w smeti = szabad = smem
+w trebati = kellene, szükséges = treba da
+w umeti = tud (megtanult dolgot) = umem
+w pomoći = segíteni = pomoći ću
+w čekati = várni = čekam
+w videti = látni = vidim
+w kupiti = megvenni = kupim
+w doći = eljönni, megjönni = dođem
+w nešto = valami
+w ništa = semmi
+w zajedno = együtt
+w možda = talán
+w zato = azért
+w zašto = miért
+w jer = mert
+g A „da” szerkezet
+p Magyarul: menni akarok, vagyis főnévi igenév. A szerb inkább így mondja: akarom, hogy megyek. Tehát: Hoću da idem.
+t Magyar|Szerb|Szó szerint
+r Menni akarok.|Hoću da idem.|Akarom, hogy megyek.
+r Aludnod kell.|Moraš da spavaš.|Kell, hogy alszol.
+r Tudunk várni.|Možemo da čekamo.|Tudjuk, hogy várunk.
+p Mindkét igét ugyanabban a személyben ragozod: ja hoću da idem, ti hoćeš da ideš.
+t Személy|moći|hteti|Tagadva
+r ja|mogu|hoću|neću
+r ti|možeš|hoćeš|nećeš
+r on, ona|može|hoće|neće
+r mi|možemo|hoćemo|nećemo
+r vi|možete|hoćete|nećete
+r oni|mogu|hoće|neće
+p Általános „kell, kellene”: treba da + ige. A treba nem ragozódik: Treba da učim, treba da učiš.
+! Figyelj a „da” három jelentésére: igen; hogy; és a da li kérdőszó része.
+s Hoću da učim srpski. = Szerbül akarok tanulni.
+s Moram da idem. = Mennem kell.
+s Mogu li da pomognem? ~ Da li mogu da pomognem? = Segíthetek?
+s Ne mogu da dođem sutra. = Nem tudok holnap eljönni.
+s Zašto ne spavaš? = Miért nem alszol?
+s Jer moram da radim. = Mert dolgoznom kell.
+s Hoćeš da idemo zajedno? = Akarod, hogy együtt menjünk?
+s Umem da kuvam. = Tudok főzni.
+s Treba da kupimo hleb. = Kenyeret kellene vennünk.
+d Mama: Hoćeš da jedeš nešto? = Akarsz enni valamit?
+d Ana: Ne mogu više, hvala! = Nem bírok többet, köszönöm!
+d Mama: Moraš da probaš kolač! = Meg kell kóstolnod a süteményt!
+d Ana: Dobro, samo malo. Mogu li da pomognem? = Jó, csak egy kicsit. Segíthetek?
+d Mama: Ne treba, samo sedi. = Nem kell, csak ülj.
+f Hoću ___ idem kući.|da|je, li|Haza akarok menni.|hoću + da + ragozott ige
+f Moraš da ___.|spavaš|spavati, spava|Aludnod kell.|mindkét ige ugyanabban a személyben
+f Mi ___ da čekamo.|možemo|mogu, može|Tudunk várni.|mi → možemo
+f Ja ___ da idem.|neću|ne hoću, nemam|Nem akarok menni.|hoću tagadva: neću
+m Mondd el a párodnak, mit szeretnél hétvégén: Hoću da…
+U 4. Emberek és dolgok
+# tobbes|Többes szám|Több emberről és tárgyról beszélsz.
+w ljudi = emberek = egyes szám: čovek
+w deca = gyerekek = egyes szám: dete
+w prijatelj = barát = többes szám: prijatelji
+w prijateljica = barátnő (nem szerelmi) = többes szám: prijateljice
+w knjiga = könyv = nőnem
+w stolica = szék = nőnem
+w prozor = ablak = hímnem
+w vrata = ajtó = csak többes számban
+w ruka = kéz, kar = többes szám: ruke
+w noga = láb = többes szám: noge
+w oko = szem = többes szám: oči
+w cvet = virág = többes szám: cvetovi
+w jabuka = alma = nőnem
+w svi = mindenki
+w neki = néhány, valamelyik
+w novac = pénz = hímnem
+w stvar = dolog = nőnem!
+g Többes szám alanyesetben és tárgyesetben
+t Nem|Egyes szám|Többes szám|Tárgyeset, többes szám
+r hímnem, hosszabb szó|prozor, student|prozori, studenti|prozore, studente
+r hímnem, egy szótag|grad, sin|gradovi, sinovi|gradove, sinove
+r nőnem|žena, knjiga|žene, knjige|žene, knjige
+r semlegesnem|selo, pivo|sela, piva|sela, piva
+p Az egy szótagú hímnemű szavak többsége -ov- vagy -ev- toldást kap az -i elé: grad → gradovi, muž → muževi. Néhány kivétel: pas → psi, dan → dani, konj → konji, zub → zubi.
+p k, g, h az -i előtt itt is megváltozik: učenik (diák) → učenici, orah (dió) → orasi.
+p Rendhagyók, amiket minden nap használsz: čovek → ljudi, dete → deca, oko → oči, uvo → uši.
+! A „vrata” (ajtó) mindig többes számú: Vrata su otvorena = Az ajtó nyitva van. A „deca” mellett is többes számú ige áll: Deca spavaju.
+s Deca se igraju. = A gyerekek játszanak.
+s Ovo su moji prijatelji. = Ők a barátaim.
+s Ljudi su dobri. = Az emberek jók.
+s Imam lepe knjige. = Szép könyveim vannak.
+s Prozori su veliki. = Nagyok az ablakok.
+s Vrata su otvorena. = Az ajtó nyitva van.
+s Imaš lepe oči. = Szép szemed van.
+s Svi su ovde. = Mindenki itt van.
+d Ana: Ko su ovi ljudi? = Kik ezek az emberek?
+d Marko: To su moji prijatelji. = Ők a barátaim.
+d Ana: A ova deca? = És ezek a gyerekek?
+d Marko: To su sinovi moje sestre. = Ők a nővérem fiai.
+d Ana: Imaju velike oči! = Nagy szemük van!
+f Ovo su moji ___.|prijatelji|prijatelja, prijatelj|Ők a barátaim.|hímnem többes szám: -i
+f Lepi ___|gradovi|gradi, grada|szép városok|egy szótag: -ovi
+f ___ spavaju.|Deca|Dete, Deteta|A gyerekek alszanak.|dete → deca
+f Čitam ___.|knjige|knjiga, knjigi|Könyveket olvasok.|nőnem többes tárgyeset: -e
+m Számolj össze tíz dolgot a lakásban szerbül: jedna stolica, dve stolice, pet stolica…
+# mellek|Milyen?|Leírsz embereket, ételt, helyeket.
+w dobar = jó = dobra, dobro
+w loš = rossz = loša, loše
+w veliki = nagy = velika, veliko
+w mali = kicsi = mala, malo
+w lep = szép = lepa, lepo
+w nov = új = nova, novo
+w star = öreg, régi = stara, staro
+w mlad = fiatal = mlada, mlado
+w topao = meleg = topla, toplo
+w hladan = hideg = hladna, hladno
+w ukusan = finom = ukusna, ukusno
+w težak = nehéz = teška, teško
+w lak = könnyű = laka, lako
+w zanimljiv = érdekes = zanimljiva
+w crven = piros = crvena, crveno
+w plav = kék; szőke = plava, plavo
+w veoma = nagyon
+g A melléknév a főnévhez igazodik
+t Nem|Egyes szám|Többes szám
+r hímnem|dobar film|dobri filmovi
+r nőnem|dobra knjiga|dobre knjige
+r semlegesnem|dobro vino|dobra vina
+p Magyarul „a filmek jók”, de „jó filmek”. Szerbül a jelző előtte is mindig igazodik: dobri filmovi.
+p Néhány hímnemű alakban van egy „mozgó a”, ami a többiből kiesik: dobar → dobra, hladan → hladna, umoran → umorna, topao → topla.
+t Fok|Képzés|Példák
+r Középfok (-bb)|-iji, -ji, -ši|noviji, mlađi, lepši
+r Felsőfok (leg-)|naj- + középfok|najnoviji, najlepši
+r Rendhagyó|–|dobar → bolji → najbolji
+r Rendhagyó|–|veliki → veći; mali → manji; loš → gori
+p A „mint” összehasonlításnál „od” + birtokos eset vagy „nego”: On je stariji od mene = Idősebb nálam.
+! Magadról nőként mindig -a: Ja sam umorna, gladna, srećna.
+s Ovo je veoma ukusno! = Ez nagyon finom!
+s Tvoja kuća je lepa. = Szép a házad.
+s Voda je hladna. = Hideg a víz.
+s Srpski je težak, ali zanimljiv. = A szerb nehéz, de érdekes.
+s Imam novi telefon. = Új telefonom van.
+s Ti si najbolji! = Te vagy a legjobb! (férfinak)
+s On je stariji od mene. = Ő idősebb nálam.
+s Volim crveno vino. = Szeretem a vörösbort.
+d Baka: Kakva je supa? = Milyen a leves?
+d Ana: Veoma ukusna! Najbolja supa! = Nagyon finom! A legjobb leves!
+d Baka: Da li je topla? = Meleg?
+d Ana: Jeste. A hleb je svež. = Igen. A kenyér pedig friss.
+d Baka: Ti si dobra devojka! = Jó lány vagy!
+f ___ vino|Dobro|Dobar, Dobra|jó bor|vino semlegesnemű
+f Voda je ___.|hladna|hladan, hladno|Hideg a víz.|voda nőnemű; a mozgó a kiesik
+f Ona je ___ od mene.|mlađa|mlada, najmlađa|Fiatalabb nálam.|középfok + od
+f Ovo je ___ film.|najbolji|najdobar, bolja|Ez a legjobb film.|dobar → bolji → najbolji
+m Dicsérj meg ma valakit vagy valamit szerbül. Ételnél: Veoma je ukusno!
+# nevmas|Engem, neked, tetszik|Elmondod az érzéseidet és azt, mi tetszik.
+w sviđa mi se = tetszik nekem
+w me = engem (rövid)
+w te = téged (rövid)
+w ga = őt (férfit), azt
+w je = őt (nőt), azt
+w mi = nekem (rövid); mi (többen)
+w mu = neki (férfinak)
+w joj = neki (nőnek)
+w nas = minket
+w nam = nekünk
+w vas = titeket, Önt
+w poljubac = puszi, csók = hímnem
+w zagrljaj = ölelés = hímnem
+w srce = szív = semlegesnem
+w nedostajati = hiányozni = nedostajem
+w osećati se = érezni magát = osećam se
+w reći = megmondani = reći ću
+g Rövid névmások és a második hely szabálya
+t Személy|Engem… (tárgyeset)|Nekem… (dativ)|Hangsúlyos alak
+r ja|me|mi|mene, meni
+r ti|te|ti|tebe, tebi
+r on|ga|mu|njega, njemu
+r ona|je, ju|joj|nju, njoj
+r mi|nas|nam|nas, nama
+r vi|vas|vam|vas, vama
+r oni|ih|im|njih, njima
+p Ezek a rövid szavak simuló szavak: a mondat második helyére kerülnek. Volim te. Ja te volim. Mnogo te volim. „Te volim” mondatkezdésként nincs.
+p Ha több simuló szó van, kötött a sorrendjük: li, aztán sam, si, smo, ste, su, majd nekem-alak, engem-alak, se, és a végén je.
+p Tetszik: Sviđa mi se film. Ugyanaz a logika, mint magyarul: a film tetszik nekem. Többes számban: Sviđaju mi se cipele.
+p Hiányzol: Nedostaješ mi. Itt is a magyar logika segít.
+! Elöljáró után mindig a hosszú alak áll: za mene, bez tebe, sa mnom (velem), s tobom (veled).
+s Volim te. = Szeretlek.
+s Mnogo te volim. = Nagyon szeretlek.
+s Nedostaješ mi. = Hiányzol.
+s Sviđa mi se ovaj grad. ~ Ovaj grad mi se sviđa. = Tetszik nekem ez a város.
+s Da li ti se sviđa? = Tetszik neked?
+s Ne poznajem ga. = Nem ismerem őt. (férfit)
+s Reci mi istinu. = Mondd meg nekem az igazat.
+s Ovo je za tebe. = Ez a tiéd, neked van.
+s Dobro se osećam. = Jól érzem magam.
+d Marko: Da li ti se sviđa grad? = Tetszik neked a város?
+d Ana: Mnogo mi se sviđa! = Nagyon tetszik!
+d Marko: A moja porodica? = És a családom?
+d Ana: Volim ih. Baka mi je najdraža. = Szeretem őket. A nagymama a kedvencem.
+d Marko: I ona te voli. = Ő is szeret téged.
+d Ana: Ovo je za nju. = Ez neki van.
+f ___|Volim te.|Te volim., Volim ti.|Szeretlek.|A simuló szó nem állhat elöl.
+f Sviđa ___ se kafa.|mi|me, ja|Tetszik nekem a kávé.|nekem → mi
+f Ovo je za ___.|tebe|te, ti|Ez a tiéd.|elöljáró után hosszú alak
+f Vidim ___ (Marka).|ga|mu, on|Látom őt.|tárgyeset, férfi → ga
+m Mondd ma szerbül a párodnak, hogy szereted, és mondj három dolgot, ami tetszik benne.
+# genitiv|Valaminek a valamije|Birtoklást, eredetet, mennyiséget fejezel ki.
+w iz = -ból, -ből
+w od = -tól, -től
+w do = -ig
+w kod = -nál, -nél
+w pored = mellett
+w ispred = előtt (térben)
+w iza = mögött
+w oko nas = körülöttünk = oko + birtokos eset
+w čaša = pohár = nőnem
+w flaša = üveg, palack = nőnem
+w parče = szelet, darab = semlegesnem
+w rođendan = születésnap = hímnem
+w poklon = ajándék = hímnem
+w kraj = vég, vége = hímnem
+w početak = kezdet = hímnem
+w nema = nincs = birtokos esettel
+w dosta = elég
+g Birtokos eset (genitiv): a leggyakoribb eset
+t Nem|Alapalak|Egyes szám|Többes szám
+r hímnem|brat, grad|brata, grada|braće, gradova
+r nőnem|sestra, kuća|sestre, kuće|sestara, kuća
+r semlegesnem|selo|sela|sela
+p Birtokos: a sorrend a magyar fordítottja. Előbb jön a birtok, utána a birtokos: kuća moje bake = a nagymamám háza.
+p Egyetlen személynévből inkább melléknév lesz: Markov auto (Marko autója), Anina knjiga (Anna könyve). Férfinév: -ov, -ev; -a végű név: -in.
+p Ezek után mindig birtokos eset áll: iz, od, do, kod, bez, blizu, pored, ispred, iza, oko, posle, pre, zbog (miatt).
+p Mennyiség és hiány után is: čaša vode (pohár víz), malo hleba, mnogo ljudi, nema mleka (nincs tej).
+! Többes számban gyakran betolakszik egy „a”: sestra → sestara, devojka → devojaka, pismo (levél) → pisama.
+s Čašu vode, molim. = Egy pohár vizet kérek.
+s Nema mleka. = Nincs tej.
+s Ovo je kuća moje bake. = Ez a nagymamám háza.
+s Ona je iz Srbije. = Ő Szerbiából való.
+s Markov auto je ispred kuće. = Marko autója a ház előtt van.
+s Ne mogu bez tebe. = Nem bírom ki nélküled.
+s Poklon je od moje mame. = Az ajándék anyukámtól van.
+s Radim od osam do četiri. = Nyolctól négyig dolgozom.
+d Ana: Danas je rođendan tvoje mame! = Ma van anyukád születésnapja!
+d Marko: Znam. Imaš poklon? = Tudom. Van ajándékod?
+d Ana: Imam flašu vina i cveće. = Van egy üveg borom meg virág.
+d Marko: Nema torte? = Nincs torta?
+d Ana: Torta je kod tvoje sestre. = A torta a nővérednél van.
+f Čaša ___|vode|voda, vodu|egy pohár víz|mennyiség után birtokos eset
+f Nema ___.|hleba|hleb, hlebu|Nincs kenyér.|nema + birtokos eset
+f Auto je ispred ___.|kuće|kući, kuću|Az autó a ház előtt van.|ispred + birtokos eset
+f ___ knjiga|Anina|Anin, Ane je|Anna könyve|Ana → Anin-, nőnemben Anina
+m Mondd el, mi van a hűtőben és mi nincs: Imamo… Nema…

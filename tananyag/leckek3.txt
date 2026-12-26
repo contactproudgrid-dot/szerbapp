@@ -1,0 +1,389 @@
+U 5. Mesélsz
+# mult1|Mit csináltál?|Elmeséled, mi történt.
+w sinoć = tegnap este
+w prošle nedelje = múlt héten
+w onda = aztán, akkor
+w već = már
+w ručak = ebéd = hímnem
+w večera = vacsora = nőnem
+w doručak = reggeli (étkezés) = hímnem
+w meso = hús = semlegesnem
+w supa = leves = nőnem
+w pričati = beszélgetni, mesélni = pričam
+w igrati = táncolni, játszani = igram
+w šetati = sétálni = šetam
+w zaboraviti = elfelejteni = zaboravim
+w stići = megérkezni = stignem
+w dosadno = unalmas
+w lepo = szépen, szép
+g Múlt idő: sam + -la
+p A szerb beszédben lényegében egy múlt idő van. Két részből áll: a biti rövid alakja és az ige múlt idejű alakja. Az utóbbi megmutatja, ki beszél: férfi vagy nő.
+t Ki|Szerb|Magyar
+r én (nő)|radila sam|dolgoztam
+r én (férfi)|radio sam|dolgoztam
+r te (nő, férfi)|radila si, radio si|dolgoztál
+r ő (nő)|radila je|dolgozott
+r ő (férfi)|radio je|dolgozott
+r mi (vegyesen)|radili smo|dolgoztunk
+r mi (csak nők)|radile smo|dolgoztunk
+r ők|radili su|dolgoztak
+p Képzés: vedd le a -ti végződést, és tegyél hozzá -o, -la, -lo, -li, -le, -la véget: gledati → gledao, gledala.
+p Rendhagyó, de alapvető: ići → išao, išla; moći → mogao, mogla; jesti → jeo, jela; hteti → hteo, htela; biti → bio, bila.
+p Tagadás: nisam radila. A „nisam” állhat a mondat elején, mert hangsúlyos.
+! Vegyes társaságnál, akár egyetlen férfi mellett is, hímnemű többes áll: Ana i Marko su radili.
+s Šta si radila juče? = Mit csináltál tegnap? (nőtől)
+s Gledala sam film. = Filmet néztem. (nő)
+s Bila sam kod bake. = A nagymamánál voltam. (nő)
+s Jeli smo supu i meso. = Levest és húst ettünk.
+s Nisam spavala dobro. = Nem aludtam jól. (nő)
+s Zaboravila sam ključ. = Elfelejtettem a kulcsot. (nő)
+s Da li si već jeo? = Ettél már? (férfitól)
+s Sinoć smo pričali do kasno. = Tegnap este sokáig beszélgettünk.
+d Jelena: Šta si radila sinoć? = Mit csináltál tegnap este?
+d Ana: Bila sam sa Markom u gradu. = A városban voltam Markóval.
+d Jelena: Gde ste bili? = Hol voltatok?
+d Ana: Prvo smo večerali, a onda smo šetali. = Először vacsoráztunk, aztán sétáltunk.
+d Jelena: Da li je bilo lepo? = Szép volt?
+d Ana: Bilo je odlično! = Nagyszerű volt!
+f Ja (nő) ___ radila.|sam|je, si|Dolgoztam.|ja → sam
+f Marko je ___.|spavao|spavala, spavali|Marko aludt.|férfi egyes szám: -o
+f Ana i Marko su ___ film.|gledali|gledala, gledale|Anna és Marko filmet néztek.|vegyes társaság: -li
+f Ana je ___ supu.|jela|jeo, jesla|Anna levest evett.|jesti → jeo, jela
+m Este mesélj el a párodnak három dolgot, ami ma történt, múlt időben.
+# mult2|Utazás és szórend|Összefüggően mesélsz egy kirándulásról.
+w put = út; alkalom = hímnem
+w odmor = pihenés, nyaralás = hímnem
+w planina = hegy = nőnem
+w reka = folyó = nőnem
+w jezero = tó = semlegesnem
+w leto = nyár = semlegesnem
+w kiša = eső = nőnem
+w sunce = nap (égitest) = semlegesnem
+w sneg = hó = hímnem
+w granica = határ = nőnem
+w pasoš = útlevél = hímnem
+w slika = kép = nőnem
+w slikati = fényképezni; festeni = slikam
+w prvo = először
+w zatim = azután
+w na kraju = a végén
+w prvi put = először (életében)
+g Hová kerül a „sam”? A második hely
+p A múlt időben a sam, si, je, smo, ste, su mindig a mondat második helyén áll. Az első helyre bármi kerülhet, ami fontos.
+t Az első helyen|Mondat|Magyar
+r ige|Išla sam na more.|Elmentem a tengerhez.
+r idő|Juče sam išla na more.|Tegnap elmentem a tengerhez.
+r névmás|Ja sam išla na more.|Én mentem el a tengerhez.
+r kötőszó: da, kad, jer|…jer sam išla na more|…mert elmentem a tengerhez
+p Az „i” (és) és az „a” (pedig) nem számít első helynek: I išla sam na more.
+p Visszaható igénél a „se” is ide kerül, és a „je” ilyenkor kiesik: Ona se vratila = Visszajött.
+! Ha hibázol a szórendben, akkor is megértenek. Ne ez állítson meg beszéd közben.
+s Prošlog leta smo bili na moru. = Tavaly nyáron a tengernél voltunk.
+s Juče je padala kiša. = Tegnap esett az eső.
+s Prvi put sam bila u Srbiji. = Először voltam Szerbiában. (nő)
+s Putovali smo vozom. = Vonattal utaztunk.
+s Na granici smo čekali dva sata. = Két órát vártunk a határon.
+s Ona se vratila kući. = Ő hazatért.
+s Kupila sam ti poklon. = Vettem neked egy ajándékot. (nő)
+s Mnogo sam slikala. = Sokat fényképeztem. (nő)
+d Baka: Kako je bilo na putu? = Milyen volt az út?
+d Ana: Dobro, ali smo dugo čekali na granici. = Jó, de sokáig vártunk a határon.
+d Baka: Da li je padao sneg? = Esett a hó?
+d Ana: Nije, bilo je sunčano. = Nem, napos idő volt.
+d Baka: A šta ste videli? = És mit láttatok?
+d Ana: Jezero i stari grad. Sve sam slikala! = A tavat és az óvárost. Mindent lefényképeztem!
+f Helyes sorrend:|Juče sam radila.|Juče radila sam., Sam juče radila.|Tegnap dolgoztam.|a sam a második helyen áll
+f Ona se ___ kući.|vratila|je vratila, vratio|Hazatért.|se mellett a je kiesik
+f Juče je ___ kiša.|padala|padao, padalo|Tegnap esett az eső.|kiša nőnemű
+f Putovali smo ___.|vozom|voz, vozu|Vonattal utaztunk.|mivel? → -om
+m Keress egy közös nyaralós képet, és mesélj róla öt mondatban szerbül.
+# jovo|Mit fogsz csinálni?|Terveket és ígéreteket mondasz.
+w prekosutra = holnapután
+w sledeće nedelje = jövő héten
+w uskoro = hamarosan
+w večeras = ma este
+w plan = terv = hímnem
+w pozvati = felhívni, meghívni = pozovem
+w javiti se = jelentkezni = javim se
+w doneti = elhozni = donesem
+w naći = megtalálni = nađem
+w ostati = maradni = ostanem
+w početi = elkezdeni = počnem
+w ako = ha
+w sigurno = biztosan
+w obećati = megígérni = obećam
+w nadati se = remélni = nadam se
+w sam = egyedül; vagyok = nő: sama
+g Jövő idő: ću, ćeš, će
+t Személy|Névmással|Névmás nélkül|Tagadva
+r ja|ja ću raditi|radiću|neću raditi
+r ti|ti ćeš raditi|radićeš|nećeš raditi
+r on, ona|ona će raditi|radiće|neće raditi
+r mi|mi ćemo raditi|radićemo|nećemo raditi
+r vi|vi ćete raditi|radićete|nećete raditi
+r oni|oni će raditi|radiće|neće raditi
+p A „ću” is simuló szó, ezért nem állhat elöl. Ha nincs előtte semmi, hozzáragad az igéhez, és a -ti kiesik: raditi + ću → radiću.
+p A -ći végű igéknél külön marad: doći ću, ići ću.
+p Hétköznapi beszédben „da” szerkezettel is: ja ću da radim. Mindkettő jó.
+! A „neću” egyszerre jelenti azt, hogy nem fogok, és azt, hogy nem akarok.
+s Sutra ću raditi. = Holnap dolgozni fogok.
+s Pozvaću te večeras. = Ma este felhívlak.
+s Doći ćemo u petak. = Pénteken jövünk.
+s Neću zaboraviti. = Nem fogom elfelejteni.
+s Šta ćeš raditi za vikend? = Mit fogsz csinálni a hétvégén?
+s Ako bude padala kiša, ostaćemo kod kuće. = Ha esni fog, otthon maradunk.
+s Nadam se da ćeš doći. = Remélem, eljössz.
+s Sve će biti dobro. = Minden rendben lesz.
+d Marko: Šta ćemo raditi sutra? = Mit fogunk csinálni holnap?
+d Ana: Ako bude lepo vreme, ići ćemo na jezero. = Ha szép idő lesz, kimegyünk a tóhoz.
+d Marko: Važi! Pozvaću Jelenu. = Rendben! Felhívom Jelenát.
+d Ana: Ja ću napraviti sendviče. = Én készítek szendvicseket.
+d Marko: A ja ću doneti piće. = Én pedig hozok innivalót.
+f Sutra ___ raditi.|ću|hoću, sam|Holnap dolgozni fogok.|jövő idő: ću + főnévi igenév
+f ___ te sutra.|Pozvaću|Ću pozvati, Pozvatiću|Holnap felhívlak.|a -ti kiesik, a ću hozzáragad
+f Mi ___ doći.|nećemo|ne ćemo, neću|Nem fogunk eljönni.|tagadva egybeírva
+f ___ ću u petak.|Doći|Doć, Doćiti|Pénteken jövök.|-ći végű igénél külön marad
+m Írj a párodnak egy üzenetet szerbül arról, mit csináltok holnap.
+# dativ|Kivel, mivel, kinek|Elmondod, kivel vagy, mivel mész, kinek adsz.
+w dati = adni = dam
+w pokloniti = ajándékozni = poklonim
+w pokazati = megmutatni = pokažem
+w pomagati = segíteni (rendszeresen) = pomažem, + dativ
+w verovati = hinni valakinek = verujem, + dativ
+w nož = kés = hímnem
+w viljuška = villa = nőnem
+w kašika = kanál = nőnem
+w tanjir = tányér = hímnem
+w olovka = ceruza = nőnem
+w bicikl = bicikli = hímnem
+w voziti = vezetni = vozim
+w sa mnom = velem
+w s tobom = veled
+w s njim = vele (férfival)
+w s njom = vele (nővel)
+g Részes eset és eszközhatározó eset
+p Két eset egyszerre, mert magyarul mindkettő egy egyszerű rag.
+t Magyar rag|Szerb eset|hímnem, semlegesnem|nőnem|Többes szám
+r -nak, -nek|dativ|bratu|sestri|braći, sestrama
+r -val, -vel|instrumental|bratom|sestrom|braćom, sestrama
+p A dativ egyes száma ugyanaz, mint a lokativé: -u és -i. Egy tanulással kettőt kapsz.
+p Társ és eszköz: emberrel kell a „sa”, eszközzel nem. Idem sa sestrom = a nővéremmel megyek. Idem autobusom = busszal megyek. Pišem olovkom = ceruzával írok.
+p Lágy mássalhangzó (č, ć, š, ž, đ, dž, j, lj, nj, c) után -om helyett -em: prijateljem, nožem.
+p Többes számban a dativ, az instrumental és a lokativ egyforma: -ima vagy -ama: prijateljima, ženama.
+! Tipikus magyar hiba: „idem sa autobusom”. Eszköznél nincs „sa”.
+s Idem sa Markom u grad. = Markóval megyek a városba.
+s Dajem poklon tvojoj mami. = Ajándékot adok anyukádnak.
+s Da li ideš sa mnom? = Velem jössz?
+s Jedem supu kašikom. = Kanállal eszem a levest.
+s Pomažem baki u kuhinji. = Segítek a nagymamának a konyhában.
+s Idemo autom. = Autóval megyünk.
+s Verujem ti. = Hiszek neked.
+s Volim kafu sa mlekom. = Tejjel szeretem a kávét.
+d Mama: S kim ideš u grad? = Kivel mész a városba?
+d Ana: Sa Jelenom. Idemo biciklom. = Jelenával. Biciklivel megyünk.
+d Mama: Možeš li dati ovo mojoj sestri? = Oda tudnád ezt adni a nővéremnek?
+d Ana: Naravno! Daću joj. = Természetesen! Odaadom neki.
+d Mama: Hvala ti, dušo! = Köszönöm, drágám!
+f Idem ___ na posao.|autobusom|sa autobusom, autobusu|Busszal megyek dolgozni.|eszköznél nincs „sa”
+f Dajem knjigu ___.|sestri|sestru, sestrom|Könyvet adok a nővéremnek.|-nak, -nek → dativ
+f Idem sa ___.|bratom|brata, bratu|A bátyámmal megyek.|társ: sa + instrumental
+f Pišem ___.|olovkom|sa olovkom, olovku|Ceruzával írok.|eszköz, „sa” nélkül
+m Terítéskor nevezd meg az evőeszközöket, és mondd ki, mit mivel eszel.
+U 6. Igazi beszélgetések
+# aspekt|Folyamat vagy eredmény?|Érted, miért van szinte minden igéből kettő.
+w kupovati – kupiti = venni – megvenni = kupujem – kupim
+w piti – popiti = inni – meginni = pijem – popijem
+w jesti – pojesti = enni – megenni = jedem – pojedem
+w čitati – pročitati = olvasni – elolvasni = čitam – pročitam
+w pisati – napisati = írni – megírni = pišem – napišem
+w raditi – uraditi = csinálni – megcsinálni = radim – uradim
+w učiti – naučiti = tanulni – megtanulni = učim – naučim
+w dolaziti – doći = járni valahová – megjönni = dolazim – dođem
+w davati – dati = adogatni – odaadni = dajem – dam
+w govoriti – reći = beszélni – megmondani = govorim – kažem
+w gledati – pogledati = nézni – megnézni = gledam – pogledam
+w kuvati – skuvati = főzni – megfőzni = kuvam – skuvam
+w često = gyakran
+w svaki dan = minden nap
+w odjednom = hirtelen
+w konačno = végre
+g Igeszemlélet: a magyar igekötő segít
+p A szerb igék többsége párban él. A folyamatos ige a cselekvés közbeni állapotot mutatja, a befejezett ige az eredményt. Ez nagyon hasonlít a magyar igekötőkre: olvasni – elolvasni, čitati – pročitati.
+t Mikor|Melyik ige|Példa
+r most éppen|folyamatos|Čitam knjigu.
+r rendszeresen|folyamatos|Svaki dan čitam.
+r egyszer, készen van|befejezett|Pročitala sam knjigu.
+r elkezdeni, abbahagyni után|folyamatos|Počela sam da učim.
+r hoću da, moram da + egyszeri|befejezett|Moram da kupim hleb.
+p Szabály, ami alól nincs kivétel: a „most éppen csinálom” jelentéshez mindig folyamatos ige kell. A „sada kupim” hibás, helyesen: sada kupujem.
+p Képzés: gyakran előképző kerül elé (na-, po-, pro-, u-, s-), máskor az ige belseje változik (kupovati – kupiti).
+! Tippelj magyarul: ha igekötővel mondanád (megittam, elolvastam), jó eséllyel befejezett ige kell.
+s Čitala sam ceo dan. = Egész nap olvastam. (nő)
+s Pročitala sam celu knjigu. = Elolvastam az egész könyvet. (nő)
+s Popila sam kafu. = Megittam a kávét. (nő)
+s Svaki dan učim srpski. = Minden nap tanulok szerbül.
+s Naučila sam nove reči. = Megtanultam az új szavakat. (nő)
+s Moram da kupim mleko. = Vennem kell tejet.
+s Konačno sam napisala poruku. = Végre megírtam az üzenetet. (nő)
+s Šta si rekao? = Mit mondtál? (férfitól)
+d Marko: Šta radiš? = Mit csinálsz?
+d Ana: Pišem poruku na srpskom. = Üzenetet írok szerbül.
+d Marko: Još pišeš? = Még mindig írod?
+d Ana: Evo, napisala sam! Pogledaj. = Tessék, megírtam! Nézd meg.
+d Marko: Odlično! Sve si naučila! = Kiváló! Mindent megtanultál!
+f Sada ___ knjigu.|čitam|pročitam, pročitala|Most könyvet olvasok.|most éppen → folyamatos
+f Juče sam ___ celu knjigu.|pročitala|čitati, čitam|Tegnap elolvastam az egész könyvet.|eredmény → befejezett
+f Moram da ___ hleb.|kupim|kupujem, kupiti|Meg kell vennem a kenyeret.|egyszeri cél → befejezett
+f Svaki dan ___ kafu.|pijem|popijam, popila|Minden nap kávézom.|szokás → folyamatos
+m Mondj három dolgot, amit ma befejeztél: popila sam…, kupila sam…, napisala sam…
+# felszolit|Gyere, ülj le, várj!|Kérsz, hívsz, utat magyarázol.
+w dođi = gyere
+w idi = menj
+w sedi = ülj le, ülj
+w čekaj = várj
+w vidi = nézd
+w slušaj = figyelj, hallgass
+w pazi = vigyázz
+w uzmi = vegyél, vedd el
+w reci = mondd
+w daj = add
+w skrenuti = kanyarodni = skrenem
+w ugao = sarok = hímnem
+w most = híd = hímnem
+w zatvoriti = becsukni = zatvorim
+w otvoriti = kinyitni = otvorim
+w brzo = gyorsan
+g Felszólító mód
+p Az „oni” alakból indulj: vedd el a végét. Ha j marad, kész is van: čekaju → čekaj. Ha nem, tegyél hozzá -i véget: govore → govori, idu → idi.
+t Ige|Te|Ti, Ön|Mi (gyerünk)
+r čekati|čekaj|čekajte|čekajmo
+r govoriti|govori|govorite|govorimo
+r ići|idi|idite|idemo (hétköznapi)
+r doći|dođi|dođite|dođimo
+r uzeti|uzmi|uzmite|uzmimo
+p Tiltás: nemoj da + ige (nemojte többeknek vagy Önnek), vagy ne + folyamatos ige: Nemoj da čekaš! Ne čekaj!
+p „Hadd, legyen”: neka + jelen idő: Neka dođe = Jöjjön csak.
+! A „hajde” (gyerünk, na) mindenhez jó: Hajde, dođi! Hajde da jedemo!
+s Dođi ovamo! = Gyere ide!
+s Sedi, molim te. = Ülj le, kérlek.
+s Čekaj malo! = Várj egy kicsit!
+s Izvolite, uzmite kolač. = Tessék, vegyen süteményt.
+s Nemoj da brineš. = Ne aggódj.
+s Hajde da idemo! = Gyerünk, induljunk!
+s Skrenite desno na uglu. = A sarkon forduljon jobbra.
+s Zatvori vrata, molim te. = Csukd be az ajtót, kérlek.
+d Ana: Izvinite, gde je stanica? = Elnézést, hol van az állomás?
+d Prolaznik: Idite pravo do mosta. = Menjen egyenesen a hídig.
+d Ana: A onda? = És utána?
+d Prolaznik: Skrenite levo, stanica je iza ugla. = Forduljon balra, az állomás a sarkon túl van.
+d Ana: Da li je daleko? = Messze van?
+d Prolaznik: Nije, pet minuta peške. = Nem, öt perc gyalog.
+f ___ malo!|Čekaj|Čekaš, Čekati|Várj egy kicsit!|čekaju → čekaj
+f ___ ovamo, molim vas.|Dođite|Dođi, Dođete|Jöjjön ide, kérem.|magázás: -te
+f ___ da brineš!|Nemoj|Ne moraš, Nisi|Ne aggódj!|tiltás: nemoj da
+f ___ da jedemo!|Hajde|Neka, Nemoj|Gyerünk enni!|hajde da = gyerünk
+m Ma adj a párodnak két szerb „utasítást”: Dođi! Sedi! Čekaj!
+# udvarias|Udvarias kérés és az orvosnál|Udvariasan kérsz, és elmondod, ha valami fáj.
+w glava = fej = nőnem
+w stomak = has, gyomor = hímnem
+w grlo = torok = semlegesnem
+w leđa = hát (testrész) = csak többes számban
+w zub = fog = hímnem
+w boli me = fáj nekem
+w temperatura = láz, hőmérséklet = nőnem
+w lek = gyógyszer = hímnem
+w lekar = orvos = hímnem; nő: lekarka
+w apoteka = gyógyszertár = nőnem
+w bolesna = beteg (nő) = férfi: bolestan
+w zdrava = egészséges (nő) = férfi: zdrav
+w pomoć = segítség = nőnem
+w hitno = sürgősen
+w prehlađena = megfázott (nő) = férfi: prehlađen
+w alergična = allergiás (nő) = férfi: alergičan
+g Feltételes mód: bih
+t Személy|Szerb (nő, férfi)|Magyar
+r ja|htela bih, hteo bih|szeretnék
+r ti|htela bi, hteo bi|szeretnél
+r on, ona|hteo bi, htela bi|szeretne
+r mi|hteli bismo|szeretnénk
+r vi|hteli biste|szeretnétek, szeretne
+r oni|hteli bi|szeretnének
+p Képzés: a múlt idejű alak (htela, mogla, išla) és a bih, bi, bi, bismo, biste, bi. A bih is simuló szó, tehát a második helyen áll.
+p Udvarias kérés: Da li biste mogli da mi pomognete? = Tudna nekem segíteni?
+p Ha, valós: ako + jelen vagy jövő. Ha, képzelt: kad bih… vagy da + jelen: Da imam vremena, išla bih = Ha lenne időm, mennék.
+p Fáj: Boli me glava, szó szerint „a fej fáj engem”. Több dolognál: Bole me leđa, bole me noge.
+! Szerbiában a segélyhívó számok: mentő 194, rendőrség 192, tűzoltó 193.
+s Htela bih jednu kafu. = Szeretnék egy kávét. (nő)
+s Da li biste mogli da mi pomognete? = Tudna nekem segíteni?
+s Boli me glava. = Fáj a fejem.
+s Bole me leđa. = Fáj a hátam.
+s Imam temperaturu. = Lázas vagyok.
+s Alergična sam na orahe. = Allergiás vagyok a dióra. (nő)
+s Gde je apoteka? = Hol van gyógyszertár?
+s Treba mi lekar. = Orvosra van szükségem.
+s Rado bih došla. = Szívesen eljönnék. (nő)
+d Lekarka: Dobar dan. Šta vas boli? = Jó napot. Mije fáj?
+d Ana: Boli me grlo i imam temperaturu. = Fáj a torkom, és lázas vagyok.
+d Lekarka: Od kada? = Mióta?
+d Ana: Od juče. = Tegnap óta.
+d Lekarka: Pijte mnogo čaja i uzimajte ovaj lek. = Igyon sok teát, és szedje ezt a gyógyszert.
+d Ana: Koliko puta dnevno? = Naponta hányszor?
+d Lekarka: Dva puta, posle jela. = Kétszer, étkezés után.
+f Htela ___ čaj.|bih|bi, ću|Szeretnék egy teát.|ja → bih
+f ___ me glava.|Boli|Bole, Bolim|Fáj a fejem.|egy dolog fáj → boli
+f ___ me noge.|Bole|Boli, Bolem|Fáj a lábam.|több dolog → bole
+f Da li ___ mogli da mi pomognete?|biste|bih, ste|Tudna nekem segíteni?|vi → biste
+m Kérj ma mindent udvariasan: Htela bih… Da li bi mogao da…?
+# ebed|Családi ebéd|Végigcsinálsz egy ebédet a párod családjával, és minden eset a helyére kerül.
+w prijatno = jó étvágyat; kellemes
+w živeli = egészségünkre
+w nazdravlje = egészségedre = tüsszentésre is
+w dušo = drágám (megszólítás)
+w ljubavi = szerelmem (megszólítás)
+w slava = védőszent családi ünnepe = nőnem
+w gost = vendég = hímnem
+w domaćin = házigazda = hímnem
+w sarma = töltött káposzta = nőnem
+w ajvar = ajvár, paprikakrém = hímnem
+w pečenje = sült hús = semlegesnem
+w torta = torta = nőnem
+w recept = recept = hímnem
+w probati = megkóstolni = probam
+w sita sam = jóllaktam (nő) = férfi: sit sam
+w srećan put = jó utat
+w čestitam = gratulálok
+g Mind a hét eset egy helyen
+t Eset|Kérdés|Mire jó|sestra|brat
+r nominativ|ko? šta?|alany|sestra|brat
+r genitiv|čega? čiji?|birtokos, mennyiség, iz, od, bez|sestre|brata
+r dativ|kome?|-nak, -nek|sestri|bratu
+r akuzativ|koga? šta?|tárgy, hová|sestru|brata
+r vokativ|–|megszólítás|sestro!|brate!
+r instrumental|s kim? čime?|-val, -vel|sestrom|bratom
+r lokativ|gde? o čemu?|hol, miről (o)|sestri|bratu
+p A megszólító eset (vokativ) kicsi, de naponta hallani: Marko! (nem változik), mama!, brate!, dušo!, ljubavi!, bako!, gospodine! (uram).
+p Ha elakadsz az esetben, mondd alapalakban. Meg fognak érteni, és a család valószínűleg segít.
+! Szerb asztalnál a „ne, hvala” ritkán elég. A „Sita sam, sve je bilo odlično” jobban működik.
+s Prijatno! = Jó étvágyat!
+s Živeli! = Egészségünkre!
+s Sve je bilo veoma ukusno. = Minden nagyon finom volt.
+s Sita sam, hvala. = Jóllaktam, köszönöm. (nő)
+s Možete li mi dati recept? = Megadná nekem a receptet?
+s Hvala vam na ručku. = Köszönöm az ebédet.
+s Srećna slava, domaćine! = Boldog ünnepet, házigazda!
+s Dođite i vi kod nas! = Jöjjenek el Önök is hozzánk!
+s Drago mi je što sam ovde. = Örülök, hogy itt lehetek.
+d Baka: Dobro došla, dušo! Sedi! = Isten hozott, drágám! Ülj le!
+d Ana: Bolje vas našla! Ovo je za vas. = Köszönöm, örülök, hogy itt vagyok! Ez az Öné.
+d Baka: Nije trebalo! Hoćeš sarmu? = Nem kellett volna! Kérsz töltött káposztát?
+d Ana: Rado! Mnogo volim sarmu. = Szívesen! Nagyon szeretem a töltött káposztát.
+d Deda: Živeli! = Egészségünkre!
+d Ana: Živeli! Bako, ovo je najbolja sarma. = Egészségünkre! Nagymama, ez a legjobb töltött káposzta.
+d Baka: Uzmi još! = Vegyél még!
+d Ana: Ne mogu više, sita sam. Hvala vam na svemu! = Nem bírok többet, jóllaktam. Köszönök mindent!
+f Razgovaram sa ___.|bakom|baku, baki|A nagymamával beszélgetek.|sa + instrumental
+f Volim tvoju ___.|baku|baka, bake|Szeretem a nagymamádat.|tárgyeset
+f Kuća moje ___|bake|baki, baka|a nagymamám háza|birtokos eset
+f Dajem cveće ___.|baki|baku, bake|Virágot adok a nagymamának.|dativ
+f Hvala vam ___ ručku.|na|za, od|Köszönöm az ebédet.|hvala na + lokativ
+m Beszélj meg a pároddal egy „szerb ebédet”, ahol az első fél órában csak szerbül beszéltek.

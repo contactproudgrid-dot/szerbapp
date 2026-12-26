@@ -1,0 +1,79 @@
+# Mindennap
+Može! = Rendben, jöhet!
+Važi. = Oké, áll az alku.
+Nema na čemu. = Nincs mit.
+Nema problema. = Semmi gond.
+Naravno. = Természetesen.
+Ne znam. = Nem tudom.
+Svejedno mi je. = Nekem mindegy.
+Odmah dolazim. = Mindjárt jövök.
+Šta ima? = Mi újság?
+Ništa posebno. = Semmi különös.
+Polako. = Csak nyugodtan, lassan.
+Vidimo se! = Találkozunk!
+# Ha nem érted
+Ne razumem. = Nem értem.
+Možeš li da ponoviš? = Megismételnéd?
+Sporije, molim te. = Lassabban, kérlek.
+Kako se kaže … na srpskom? = Hogy mondják szerbül, hogy …?
+Šta znači …? = Mit jelent az, hogy …?
+Još učim srpski. = Még tanulom a szerbet.
+Ispravi me, molim te. = Javíts ki, kérlek.
+Da li govorite mađarski? = Beszél magyarul?
+Napiši mi to. = Írd le nekem.
+# Szerelem
+Volim te. = Szeretlek.
+I ja tebe. = Én is téged.
+Nedostaješ mi. = Hiányzol.
+Mislim na tebe. = Rád gondolok.
+Laku noć, ljubavi. = Jó éjt, szerelmem.
+Lepo sanjaj. = Szép álmokat.
+Srećna sam s tobom. = Boldog vagyok veled. (nő)
+Zagrli me. = Ölelj meg.
+Poljubi me. = Csókolj meg.
+Kako ti je prošao dan? = Milyen napod volt?
+Ponosna sam na tebe. = Büszke vagyok rád. (nő)
+# A családdal
+Drago mi je što smo se upoznali. = Örülök, hogy megismertük egymást.
+Mnogo sam čula o vama. = Sokat hallottam Önökről. (nő)
+Hvala vam na pozivu. = Köszönöm a meghívást.
+Mogu li da pomognem? = Segíthetek?
+Sve je veoma ukusno. = Minden nagyon finom.
+Sita sam, hvala. = Jóllaktam, köszönöm. (nő)
+Pozdravi mamu! = Add át üdvözletemet anyukádnak!
+Srećan rođendan! = Boldog születésnapot!
+Srećan Božić! = Boldog karácsonyt!
+Srećna Nova godina! = Boldog új évet!
+# Étterem, kávézó
+Imate li slobodan sto? = Van szabad asztaluk?
+Jelovnik, molim vas. = Az étlapot kérem.
+Šta preporučujete? = Mit ajánl?
+Ja ću supu. = Én levest kérek.
+Bez mesa, molim. = Hús nélkül kérem.
+Račun, molim. = A számlát kérem.
+Plaćam karticom. = Kártyával fizetek.
+Zadržite kusur. = Tartsa meg a visszajárót.
+# Bolt, piac
+Samo gledam, hvala. = Csak nézelődöm, köszönöm.
+Koliko košta ovo? = Mennyibe kerül ez?
+Imate li veći broj? = Van nagyobb méretben?
+Mogu li da probam? = Felpróbálhatom?
+Uzeću ovo. = Ezt elviszem.
+Preskupo je. = Túl drága.
+To je sve, hvala. = Ennyi lesz, köszönöm.
+# Út, közlekedés
+Gde je autobuska stanica? = Hol van a buszállomás?
+Kada polazi voz? = Mikor indul a vonat?
+Kako da stignem do centra? = Hogy jutok el a központba?
+Da li je daleko? = Messze van?
+Izgubila sam se. = Eltévedtem. (nő)
+Jednu povratnu kartu, molim. = Egy retúrjegyet kérek.
+Stanite ovde, molim vas. = Itt álljon meg, kérem.
+# Baj esetén
+Upomoć! = Segítség!
+Pozovite hitnu pomoć! = Hívják a mentőket!
+Treba mi lekar. = Orvosra van szükségem.
+Nije mi dobro. = Nem vagyok jól.
+Alergična sam na … = Allergiás vagyok a(z) … (nő)
+Ukrali su mi novčanik. = Ellopták a pénztárcámat.
+Hitna pomoć: 194 = Mentők: 194

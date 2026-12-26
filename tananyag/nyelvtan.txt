@@ -1,0 +1,209 @@
+# esetek|Mind a hét eset táblázatban
+p Egyes szám. A zárójeles kérdés vagy rag segít kiválasztani az esetet.
+t Eset|hímnem (grad, brat)|nőnem (žena)|semleges (selo)
+r nominativ (ki, mi)|grad, brat|žena|selo
+r genitiv (valaminek a…)|grada, brata|žene|sela
+r dativ (-nak, -nek)|gradu, bratu|ženi|selu
+r akuzativ (-t)|grad, brata|ženu|selo
+r vokativ (megszólítás)|grade, brate|ženo|selo
+r instrumental (-val, -vel)|gradom, bratom|ženom|selom
+r lokativ (hol)|gradu, bratu|ženi|selu
+p Többes szám.
+t Eset|hímnem|nőnem|semleges
+r nominativ|gradovi|žene|sela
+r genitiv|gradova|žena|sela
+r dativ|gradovima|ženama|selima
+r akuzativ|gradove|žene|sela
+r instrumental|gradovima|ženama|selima
+r lokativ|gradovima|ženama|selima
+p Mássalhangzóra végződő nőnemű szavak (noć, stvar, ljubav, reč): egyes számban noć, noći, noći, noć, noći, noći (vagy noću), noći. Többes számban noći, a többes -ima: noćima.
+! Három spórolási lehetőség: a dativ és a lokativ egyforma; a többes dativ, instrumental és lokativ egyforma; élettelen hímnemnél és semlegesnemnél a tárgyeset megegyezik az alanyesettel.
+# melleknevrag|A melléknevek ragozása
+p A nővel (dobra žena), férfival (dobar brat) és semleges szóval (dobro selo).
+t Eset|hímnem|nőnem|semleges
+r nominativ|dobar|dobra|dobro
+r genitiv|dobrog|dobre|dobrog
+r dativ, lokativ|dobrom|dobroj|dobrom
+r akuzativ|dobar (élő: dobrog)|dobru|dobro
+r instrumental|dobrim|dobrom|dobrim
+r többes nominativ|dobri|dobre|dobra
+r többes genitiv|dobrih|dobrih|dobrih
+r többes akuzativ|dobre|dobre|dobra
+r többes dativ, lokativ, instrumental|dobrim|dobrim|dobrim
+p Ugyanígy ragozódik a moj, tvoj, naš, vaš, ovaj, taj és onaj. Például: mog brata, mojoj sestri, sa mojim bratom.
+# birtokos|Birtokos névmások
+t Kié?|hímnem|nőnem|semleges
+r az én…|moj|moja|moje
+r a te…|tvoj|tvoja|tvoje
+r az ő (férfi)|njegov|njegova|njegovo
+r az ő (nő)|njen|njena|njeno
+r a mi…|naš|naša|naše
+r a ti, az Ön…|vaš|vaša|vaše
+r az ő (több)|njihov|njihova|njihovo
+r a saját…|svoj|svoja|svoje
+p A „svoj” akkor kell, ha a birtokos maga az alany: Ana voli svoju mamu = Anna a saját anyukáját szereti. Az „Ana voli njenu mamu” valaki más anyukáját jelentené.
+# mutato|Mutató névmások: ez, az, amaz
+t Hol van?|hímnem|nőnem|semleges
+r nálam (ez)|ovaj|ova|ovo
+r nálad (az)|taj|ta|to
+r távol (amaz)|onaj|ona|ono
+p Ugyanígy jár: ovde, tu, tamo (itt, ott nálad, ott) és ovako, tako, onako (így, úgy).
+# elolj|Elöljárók esetek szerint
+t Eset|Elöljárók|Példa
+r genitiv|iz, od, do, kod, bez, blizu, pored, ispred, iza, iznad, ispod, oko, posle, pre, zbog, protiv|posle ručka
+r dativ|ka (felé), prema (felé, iránt)|prema gradu
+r akuzativ|u, na (hová); za (-ért, számára); kroz (át)|za tebe, kroz park
+r instrumental|sa (-val, -vel); pod, nad, pred, među, za (hol)|sa sestrom, pod stolom
+r lokativ|u, na (hol); o (-ról, -ről); po (szerte, szerint)|o filmu
+p Az „u, na” kétféle esetet kaphat: hová → akuzativ, hol → lokativ.
+# igek|Több mint 40 fontos ige
+p Mindig ezt a négy alakot tanuld: szótári alak, én-alak, ők-alak, múlt idő nőnemben. Zárójelben a befejezett pár.
+t Ige|ja|oni|múlt (nő)
+r biti – lenni|sam, jesam|su|bila
+r imati – van valamije|imam|imaju|imala
+r hteti – akarni|hoću|hoće|htela
+r moći – tudni, bírni|mogu|mogu|mogla
+r morati – kell|moram|moraju|morala
+r znati – tudni|znam|znaju|znala
+r ići (otići) – menni|idem|idu|išla
+r dolaziti (doći) – jönni|dolazim|dolaze|dolazila
+r doći – megjönni|dođem|dođu|došla
+r raditi (uraditi) – dolgozni|radim|rade|radila
+r govoriti (reći) – beszélni|govorim|govore|govorila
+r reći – megmondani|kažem|kažu|rekla
+r pričati (ispričati) – mesélni|pričam|pričaju|pričala
+r pitati – kérdezni|pitam|pitaju|pitala
+r odgovarati (odgovoriti) – válaszolni|odgovaram|odgovaraju|odgovarala
+r misliti – gondolni|mislim|misle|mislila
+r voleti – szeretni|volim|vole|volela
+r želeti – kívánni|želim|žele|želela
+r videti – látni|vidim|vide|videla
+r gledati (pogledati) – nézni|gledam|gledaju|gledala
+r slušati – hallgatni|slušam|slušaju|slušala
+r čuti – hallani|čujem|čuju|čula
+r jesti (pojesti) – enni|jedem|jedu|jela
+r piti (popiti) – inni|pijem|piju|pila
+r spavati – aludni|spavam|spavaju|spavala
+r ustajati (ustati) – felkelni|ustajem|ustaju|ustajala
+r čitati (pročitati) – olvasni|čitam|čitaju|čitala
+r pisati (napisati) – írni|pišem|pišu|pisala
+r učiti (naučiti) – tanulni|učim|uče|učila
+r razumeti – érteni|razumem|razumeju|razumela
+r kupovati (kupiti) – venni|kupujem|kupuju|kupovala
+r plaćati (platiti) – fizetni|plaćam|plaćaju|plaćala
+r davati (dati) – adni|dajem|daju|davala
+r uzimati (uzeti) – venni, elvenni|uzimam|uzimaju|uzimala
+r kuvati (skuvati) – főzni|kuvam|kuvaju|kuvala
+r živeti – élni, lakni|živim|žive|živela
+r čekati (sačekati) – várni|čekam|čekaju|čekala
+r tražiti (naći) – keresni|tražim|traže|tražila
+r putovati (otputovati) – utazni|putujem|putuju|putovala
+r zvati (pozvati) – hívni|zovem|zovu|zvala
+r zaboravljati (zaboraviti) – elfelejteni|zaboravljam|zaboravljaju|zaboravljala
+# vissza|Visszaható igék: se
+p Sok ige mellett „se” áll. Nem ragozódik, minden személyben „se” marad, és simuló szó, tehát a második helyen van.
+t Ige|Magyar|Példa
+r zvati se|hívják (a neve)|Zovem se Ana.
+r osećati se|érzi magát|Osećam se dobro.
+r tuširati se|zuhanyozik|Tuširam se ujutru.
+r smejati se|nevet|Zašto se smeješ?
+r plašiti se|fél (valamitől: genitiv)|Plašim se pasa.
+r šaliti se|viccel|Šalim se!
+r sećati se|emlékszik (valamire: genitiv)|Sećam se tebe.
+r vratiti se|visszatér|Vratiću se sutra.
+! A „se” általános alanyt is jelent: Kako se kaže? = Hogy mondják? Ovde se ne puši = Itt nem dohányzunk.
+# szorend|Simuló szavak sorrendje
+p Ha egy mondatban több rövid szó is van, mindig ebben a sorrendben állnak, a mondat első egysége után.
+t Hely|Szavak
+r 1|li
+r 2|sam, si, smo, ste, su; bih, bi, bismo, biste; ću, ćeš, će, ćemo, ćete
+r 3|mi, ti, mu, joj, nam, vam, im
+r 4|me, te, ga, je, ju, nas, vas, ih
+r 5|se
+r 6|je (van)
+p Példák: Dala sam ti ga = Odaadtam neked. Dao mi ga je = Odaadta nekem. Pokazaću ti je = Megmutatom neked őt. Da li si mu se javila? = Jelentkeztél nála?
+# tagadas|Tagadás
+t Állítás|Tagadás
+r znam|ne znam
+r imam|nemam
+r hoću|neću
+r sam|nisam
+r ima (van)|nema (nincs, + genitiv)
+r neko (valaki)|niko (senki)
+r nešto (valami)|ništa (semmi)
+r negde (valahol)|nigde (sehol)
+r uvek (mindig)|nikad (soha)
+p A ni- kezdetű szó mellett az ige is tagad, mint magyarul: Niko ne zna = Senki sem tudja. Nikad ništa ne kažeš = Soha nem mondasz semmit.
+# kerdoszavak|Kérdőszavak
+t Szerb|Magyar|Példa
+r ko|ki|Ko je to?
+r šta|mi, mit|Šta radiš?
+r gde|hol|Gde si?
+r kuda|merre, hová|Kuda ideš?
+r odakle|honnan|Odakle si?
+r kada, kad|mikor|Kad dolaziš?
+r kako|hogyan|Kako si?
+r zašto|miért|Zašto ne?
+r koliko|mennyi, hány|Koliko košta?
+r koji, koja, koje|melyik|Koji film?
+r kakav, kakva, kakvo|milyen|Kakva je kafa?
+r čiji, čija, čije|kié|Čija je torba?
+# kotoszavak|Kötőszavak, amikkel hosszabb mondatot építesz
+t Szerb|Magyar|Példa
+r i|és, is|Ana i Marko
+r a|pedig, és (ellentét)|Ja radim, a on spava.
+r ali|de|Umorna sam, ali srećna.
+r ili|vagy|kafa ili čaj
+r da|hogy|Znam da si tu.
+r jer|mert|…jer te volim
+r zato što|azért, mert|zato što pada kiša
+r ako|ha|ako imaš vremena
+r kad|amikor|kad dođeš
+r dok|amíg, miközben|dok čekam
+r iako|bár, habár|iako je kasno
+r koji, koja, koje|aki, ami, amely|čovek koji radi ovde
+# hangvalt|Hangváltozások
+p Ezek nem külön szabályok az egyes szavakhoz, hanem ugyanaz a pár jelenség mindenhol.
+t Mi történik|Példa
+r k → c az -i előtt|banka → u banci, učenik → učenici
+r g → z az -i előtt|knjiga → u knjizi
+r h → s az -i előtt|orah → orasi
+r k → č az -e előtt|čovek → čoveče!
+r mozgó a|pas → psa, dobar → dobra, petak → petka
+r l → o a szó végén|radio, de radila; beo (fehér), de bela
+r lágy mássalhangzó után o → e|muž → muževi, prijatelj → prijateljem
+! Rokonoknál és neveknél általában nem változik: baka → baki, Anka → Anki.
+# szamok|Sorszámok és dátum
+t Szám|Sorszám|Szám|Sorszám
+r 1.|prvi|7.|sedmi
+r 2.|drugi|8.|osmi
+r 3.|treći|9.|deveti
+r 4.|četvrti|10.|deseti
+r 5.|peti|11.|jedanaesti
+r 6.|šesti|20.|dvadeseti
+p Úgy viselkedik, mint egy melléknév: prvi put, prva ulica levo, drugo pivo.
+p Dátum: a nap és a hónap birtokos esetben áll. Mikor? Petog maja = május 5-én. Danas je peti maj = Ma május 5-e van.
+p Hónapok: januar, februar, mart, april, maj, jun, jul, avgust, septembar, oktobar, novembar, decembar. „Valamelyik hónapban”: u januaru, u maju, u septembru.
+# kolcsonszavak|Szavak, amiket magyarként már ismersz
+p Rengeteg közös szó van a két nyelvben, részben szláv eredetű magyar, részben magyar vagy közös eredetű szerb szavak. Ezeket ingyen kapod.
+t Szerb|Magyar|Szerb|Magyar
+r ulica|utca|sreda|szerda
+r ključ|kulcs|četvrtak|csütörtök
+r mačka|macska|petak|péntek
+r soba|szoba|subota|szombat
+r slama|szalma|kovač|kovács
+r kobasica|kolbász|paprikaš|paprikás
+r čizma|csizma|gulaš|gulyás
+r salaš|szállás, tanya|palačinka|palacsinta
+r lopata|lapát|breskva|őszibarack (barack)
+r šogor|sógor|šljiva|szilva
+p Hamis barátok, amik magyarul mást jelentenek:
+t Szerbül|Jelentése|Nem ez
+r brat|fiútestvér|barát (az: drug, prijatelj)
+r baka|nagymama|katona
+r most|híd|most (az: sada)
+r pet|öt|–
+r to|az|tó (az: jezero)
+r sat|óra|–
+r kuća|ház|kutya (az: pas)
+r on|ő (férfi)|ón
